@@ -13,13 +13,14 @@ the Convolutional Block Attention Module (**CBAM**) at different network depths 
 **PolypGen** and **Kvasir-SEG** datasets to assess where attention placement 
 matters most for polyp detection performance.
 
-## Framework
+## Datasets
 
-![Framework](figures/framework.png)
+Download the datasets from the official sources:
 
-## Attention Maps (EigenCAM)
+- [PolypGen](https://www.synapse.org/#!Synapse:syn26376615/wiki/)
+- [Kvasir-SEG](https://datasets.simula.no/kvasir-seg/)
 
-![Attention Maps](figures/Figure7_attention_maps.png)
+Place the downloaded data under the `./data` folder:
 
 ## Environment Setup
 
@@ -36,11 +37,6 @@ conda activate cbam-yolov9
 pip install -r requirements.txt
 ```
 
-## Datasets
+## Attention Maps (EigenCAM)
 
-Download the datasets from the official sources:
-
-- [PolypGen](https://www.synapse.org/#!Synapse:syn26376615/wiki/)
-- [Kvasir-SEG](https://datasets.simula.no/kvasir-seg/)
-
-Place the downloaded data under the `./data` folder:
+![Attention Maps](figures/Figure7_attention_maps.png)
