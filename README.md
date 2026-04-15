@@ -43,7 +43,8 @@ pip install -r requirements.txt
 ## Acknowledgements and References
 The code implementation is inspired and partially based on earlier works xx-xx]. Thanks for their contributions to the open-source community.
 
-'''
+```
 [1] Ali, S., Jha, D., Ghatwary, N., Realdon, S., Cannizzaro, R., Salem, O.E., Lamarque, D., Daul, C., Riegler, M.A., Anonsen, K.V. and Petlund, A., 2023. 
 A multi-centre polyp detection and segmentation dataset for generalisability assessment. *Scientific Data*, 10(1), p.75. https://doi.org/10.1038/s41597-023-01981-y
-'''
+
+```
